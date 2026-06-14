@@ -299,6 +299,13 @@ const App = () => {
           <p className="text-slate-500 font-medium mt-1">把「未來的你」納入資產負債表——計算你該有的股票曝險與槓桿</p>
         </header>
 
+        {/* 置頂導引橫幅：連到完整說明頁 */}
+        <a href="/guide/"
+          className="group flex items-center justify-between gap-3 mb-8 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white px-5 py-4 shadow-md hover:shadow-lg hover:opacity-95 transition-all">
+          <span className="font-bold text-sm md:text-base">📖 第一次接觸生命週期投資？先看「完整說明」搞懂背後原理</span>
+          <span className="font-black text-lg shrink-0 transition-transform group-hover:translate-x-1">→</span>
+        </a>
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
           {/* ── 左欄：控制台 ── */}
