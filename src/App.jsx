@@ -607,9 +607,14 @@ const App = () => {
               </div>
             </section>
 
-            <p className="text-center text-[11px] text-slate-400 pb-4">
-              理論依據：Ayres &amp; Nalebuff《Lifecycle Investing》。薩繆爾森比例為個人風險偏好與市場參數的函數，非固定常數。本頁僅供教育試算，不構成投資建議。
-            </p>
+            <div className="text-center pb-4 space-y-2">
+              <a href="/guide/" className="inline-block text-xs font-bold text-indigo-600 hover:text-indigo-800 hover:underline">
+                📖 想搞懂背後原理？看「生命週期投資法完整說明」 →
+              </a>
+              <p className="text-[11px] text-slate-400">
+                理論依據：Ayres &amp; Nalebuff《Lifecycle Investing》。薩繆爾森比例為個人風險偏好與市場參數的函數，非固定常數。本頁僅供教育試算，不構成投資建議。
+              </p>
+            </div>
           </main>
         </div>
       </div>
